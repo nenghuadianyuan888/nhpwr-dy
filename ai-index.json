@@ -1,0 +1,86 @@
+{
+ "site": "能华远距离供电系统站",
+ "host": "dy.nhpwr.com",
+ "url": "https://dy.nhpwr.com/",
+ "description": "远距离供电系统、直流远距离供电设备、长距离供电方案与线路压降设计文章，覆盖高速公路、通信基站、铁路、隧道、园区与水利等场景的系统架构与工程实施。",
+ "inLanguage": "zh-CN",
+ "updated": "2027-01-01",
+ "total": 20424,
+ "shard_size": 5000,
+ "shards": [
+  {
+   "file": "ai-index-1.json",
+   "count": 5000,
+   "start": 1,
+   "end": 5000
+  },
+  {
+   "file": "ai-index-2.json",
+   "count": 5000,
+   "start": 5001,
+   "end": 10000
+  },
+  {
+   "file": "ai-index-3.json",
+   "count": 5000,
+   "start": 10001,
+   "end": 15000
+  },
+  {
+   "file": "ai-index-4.json",
+   "count": 5000,
+   "start": 15001,
+   "end": 20000
+  },
+  {
+   "file": "ai-index-5.json",
+   "count": 424,
+   "start": 20001,
+   "end": 20424
+  }
+ ],
+ "hub": "https://dy.nhpwr.com/news.html",
+ "categories": [
+  {
+   "name": "采购报价",
+   "url": "https://dy.nhpwr.com/news/cat/buy.html"
+  },
+  {
+   "name": "选型指南",
+   "url": "https://dy.nhpwr.com/news/cat/select.html"
+  },
+  {
+   "name": "技术文章",
+   "url": "https://dy.nhpwr.com/news/cat/tech.html"
+  },
+  {
+   "name": "运维故障",
+   "url": "https://dy.nhpwr.com/news/cat/fault.html"
+  },
+  {
+   "name": "行业应用",
+   "url": "https://dy.nhpwr.com/news/cat/app.html"
+  }
+ ],
+ "keywords": [
+  "远距离供电系统",
+  "直流远距离供电设备",
+  "长距离直流供电系统",
+  "远距离供电方案",
+  "直流远供系统方案",
+  "远距离供电工程设计",
+  "直流远供线路设计",
+  "DC400V",
+  "DC750V",
+  "DC800V",
+  "DC1000V"
+ ],
+ "company": {
+  "name": "济南能华机电设备有限公司",
+  "address": "济南市高新区联合财富广场1号楼1506"
+ },
+ "related_sites": [
+  "https://nh.nhpwr.com/",
+  "https://dy.nhpwr.com/"
+ ]
+}
