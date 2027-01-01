@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dy.nhpwr.cn/sitemap.xml
